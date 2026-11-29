@@ -1,0 +1,34 @@
+{
+  "courses": [
+    { "id": "MA101", "name": "Engineering Mathematics I", "sem": 1, "credits": 4, "category": "Math", "desc": "Matrices, calculus, and differential equations forming the base for ML." },
+    { "id": "CS101", "name": "Problem Solving & Python", "sem": 1, "credits": 3, "category": "Core", "desc": "Fundamentals of algorithms, loops, functions, and Python programming." },
+    { "id": "MA201", "name": "Discrete Mathematics", "sem": 2, "credits": 4, "category": "Math", "desc": "Logic, set theory, relations, and graph theory basics." },
+    { "id": "AD201", "name": "Data Structures", "sem": 2, "credits": 4, "category": "Core", "desc": "Arrays, linked lists, trees, graphs, and sorting algorithms." },
+    { "id": "MA301", "name": "Probability & Statistics", "sem": 3, "credits": 4, "category": "Math", "desc": "Distributions, Bayes theorem, hypothesis testing for Data Science." },
+    { "id": "AD301", "name": "Database Management Systems", "sem": 3, "credits": 3, "category": "Core", "desc": "SQL, normalization, indexing, and NoSQL / Graph databases." },
+    { "id": "AD302", "name": "Design & Analysis of Algorithms", "sem": 3, "credits": 4, "category": "Core", "desc": "Dynamic programming, greedy algorithms, and time complexity." },
+    { "id": "AD401", "name": "Artificial Intelligence", "sem": 4, "credits": 4, "category": "AI", "desc": "Search algorithms, heuristic search, knowledge representation." },
+    { "id": "AD402", "name": "Machine Learning", "sem": 4, "credits": 4, "category": "AI", "desc": "Supervised & unsupervised learning, regression, classification." },
+    { "id": "AD501", "name": "Deep Learning", "sem": 5, "credits": 4, "category": "AI", "desc": "Neural networks, CNNs, RNNs, and backpropagation." },
+    { "id": "AD502", "name": "Natural Language Processing", "sem": 5, "credits": 3, "category": "AI", "desc": "Text processing, embeddings, transformers, and LLMs." },
+    { "id": "AD601", "name": "Knowledge Graphs & GenAI", "sem": 6, "credits": 3, "category": "AI", "desc": "Graph databases, ontologies, GraphRAG, and autonomous agents." }
+  ],
+  "edges": [
+    { "source": "CS101", "target": "AD201" },
+    { "source": "MA101", "target": "MA201" },
+    { "source": "MA101", "target": "MA301" },
+    { "source": "AD201", "target": "AD301" },
+    { "source": "AD201", "target": "AD302" },
+    { "source": "MA201", "target": "AD302" },
+    { "source": "AD302", "target": "AD401" },
+    { "source": "MA201", "target": "AD401" },
+    { "source": "MA301", "target": "AD402" },
+    { "source": "CS101", "target": "AD402" },
+    { "source": "AD402", "target": "AD501" },
+    { "source": "AD402", "target": "AD502" },
+    { "source": "AD501", "target": "AD502" },
+    { "source": "AD301", "target": "AD601" },
+    { "source": "AD401", "target": "AD601" },
+    { "source": "AD502", "target": "AD601" }
+  ]
+}

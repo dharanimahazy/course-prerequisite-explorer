@@ -21,7 +21,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 
-const API_BASE = 'http://127.0.0.1:5000/api';
+const API_BASE = 'https://course-prerequisite-explorer.onrender.com/api';
 
 export default function App() {
   const [courses, setCourses] = useState([]);
